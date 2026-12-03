@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KAVIQ Seed Challenge — Race the Exact Same Sequence</title>
+  <meta name="description" content="An athlete challenged you to beat their reaction score on KAVIQ. Open in KAVIQ on iPhone or iPad to race the exact same deterministic target sequence.">
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="../styles.css">
+  <style>
+    .challenge-wrap {
+      min-height: calc(100vh - 200px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 48px 24px;
+    }
+    .challenge-card {
+      width: 100%;
+      max-width: 520px;
+      background: var(--surface);
+      border: 1px solid var(--border-strong);
+      border-radius: 28px;
+      padding: 34px 28px;
+      text-align: center;
+      box-shadow: var(--shadow-lg);
+    }
+    .challenge-score {
+      font-size: clamp(46px, 9vw, 68px);
+      font-weight: 900;
+      line-height: 1.05;
+      color: var(--mint);
+      margin: 14px 0 6px;
+    }
+    .challenge-meta-box {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      margin: 24px 0;
+      text-align: left;
+    }
+    .challenge-cell {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 14px;
+    }
+    .challenge-cell span {
+      display: block;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .challenge-cell strong {
+      font-size: 15px;
+      color: var(--text);
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="../">
+        <img class="brand-icon" src="../assets/app-icon.png" alt="KAVIQ App Icon" width="34" height="34">
+        <span><strong style="color:var(--text);">KAVI</strong><span>Q</span></span>
+      </a>
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle theme">☀️</button>
+        <a class="btn btn-secondary btn-sm" href="../">Explore KAVIQ</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="hero-backdrop challenge-wrap">
+    <section class="challenge-card">
+      <span class="pill" style="margin-bottom:16px;">⚡ KAVIQ Ghost Challenge</span>
+      <h1 id="ch-headline" style="font-size:26px;font-weight:900;line-height:1.2;">You've Been Challenged!</h1>
+      <p id="ch-sub" style="font-size:14.5px;color:var(--muted);margin-top:8px;">
+        Race the exact same deterministic target sequence on iPhone or iPad.
+      </p>
+
+      <div class="challenge-score tabular" id="ch-score">—</div>
+      <div id="ch-score-label" style="font-size:12.5px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:var(--muted);">Target Score to Beat</div>
+
+      <div class="challenge-meta-box">
+        <div class="challenge-cell">
+          <span>Drill</span>
+          <strong id="ch-drill">Reflex Wall</strong>
+        </div>
+        <div class="challenge-cell">
+          <span>Deterministic Seed</span>
+          <strong class="mono" id="ch-seed">—</strong>
+        </div>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:10px;">
+        <a class="btn btn-primary" href="mailto:support@kaviq.app?subject=KAVIQ%20TestFlight%20Access">Get KAVIQ on iPhone (TestFlight)</a>
+        <a class="btn btn-secondary" href="../#try-it">Warm Up in Your Browser →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div><strong style="color:var(--text);">KAVIQ</strong> by Rendezvous Labs</div>
+        <div>&copy; 2026 Rendezvous Labs. All rights reserved.</div>
+      </div>
+      <div class="footer-links">
+        <a href="../">Home</a>
+        <a href="../privacy/">Privacy Policy</a>
+        <a href="../terms/">Terms of Use</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../app.js"></script>
+  <script>
+    (function () {
+      const DRILLS = {
+        wall: { title: "Reflex Wall", unit: "hits", lower: false },
+        lights: { title: "Start Lights", unit: "ms", lower: true },
+        feint: { title: "Feint Filter", unit: "ms", lower: true },
+        split: { title: "Split Decision", unit: "ms", lower: true },
+        audio: { title: "Starter Gun", unit: "ms", lower: true },
+        haptic: { title: "Haptic Pulse", unit: "ms", lower: true },
+        intercept: { title: "Target Intercept", unit: "ms", lower: true },
+        overload: { title: "Focus Overload", unit: "ms", lower: true }
+      };
+
+      const params = new URLSearchParams(window.location.search);
+      const drillKey = params.get("d") || "";
+      const seed = (params.get("s") || "").replace(/[^a-zA-Z0-9]/g, "").slice(0, 16);
+      const rawScore = params.get("sc");
+      const score = rawScore && /^\d{1,5}$/.test(rawScore) ? rawScore : null;
+      const rawUser = (params.get("u") || "An Athlete").replace(/[^a-zA-Z0-9 _.-]/g, "").trim().slice(0, 16) || "An Athlete";
+
+      const drill = DRILLS[drillKey];
+      if (drill && score) {
+        document.getElementById("ch-headline").textContent = rawUser + " challenged you on " + drill.title;
+        document.getElementById("ch-score").textContent = score + " " + drill.unit;
+        document.getElementById("ch-score-label").textContent = drill.lower ? "Beat This Time (Lower Wins)" : "Beat This Burst Score (Higher Wins)";
+        document.getElementById("ch-drill").textContent = drill.title;
+        document.getElementById("ch-seed").textContent = seed || "Custom";
+      } else {
+        document.getElementById("ch-score").textContent = "120Hz";
+        document.getElementById("ch-score-label").textContent = "Deterministic Ghost Replays";
+        document.getElementById("ch-seed").textContent = "SplitMix64";
+      }
+    })();
+  </script>
+</body>
+</html>

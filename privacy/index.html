@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — KAVIQ by Rendezvous Labs</title>
+  <meta name="description" content="KAVIQ Privacy Policy: zero custom tracking servers, zero third-party ads, 100% on-device Apple Health correlations, and private iCloud sync.">
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
+  <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="../">
+        <img class="brand-icon" src="../assets/app-icon.png" alt="KAVIQ App Icon" width="34" height="34">
+        <span><strong style="color:var(--text);">KAVI</strong><span>Q</span></span>
+      </a>
+
+      <nav class="nav-links" data-nav-links aria-label="Primary Navigation">
+        <a href="../">Home</a>
+        <a href="../support/">Support</a>
+        <a href="./" class="active">Privacy</a>
+        <a href="../terms/">Terms</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle theme">☀️</button>
+        <button type="button" class="menu-toggle" data-menu-toggle aria-label="Open menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container-narrow">
+      <span class="eyebrow">Legal &amp; Trust</span>
+      <h1>Privacy Policy</h1>
+      <p class="page-meta">Effective Date: November 27, 2026 &bull; KAVIQ by Rendezvous Labs</p>
+    </div>
+  </section>
+
+  <main class="container-narrow prose">
+    <div class="callout">
+      <p><strong>Plain-English Summary:</strong> KAVIQ does not run custom tracking servers, does not display third-party ads, and does not sell or share your personal or health data. Your workout history stays on your Apple devices and your private iCloud database.</p>
+    </div>
+
+    <h2>1. Who We Are</h2>
+    <p>KAVIQ is developed and operated by Harsh Arora under the studio brand <strong>Rendezvous Labs</strong> (&ldquo;we&rdquo;, &ldquo;us&rdquo;, or &ldquo;our&rdquo;). If you have any privacy questions, contact us at <a href="mailto:support@kaviq.app">support@kaviq.app</a>.</p>
+
+    <h2>2. Data Stored Locally &amp; in Your Private iCloud</h2>
+    <p>KAVIQ stores your reaction-time sessions, personal bests, streaks, and optional display name locally on your device using Apple SwiftData and, when iCloud is enabled on your Apple ID, syncs them directly to your personal private CloudKit database. We do not have access to your private iCloud records.</p>
+
+    <h2>3. Apple Health (HealthKit) Data</h2>
+    <p>If you explicitly choose to connect Apple Health, KAVIQ requests read-only access to overnight Sleep Analysis and Heart Rate Variability (HRV) strictly to compute your on-device Central Nervous System (CNS) Readiness insights, and optional write access only if you choose to log reflex training summaries.</p>
+    <ul>
+      <li>All HealthKit calculations run <strong>100% on-device</strong>.</li>
+      <li>HealthKit data is <strong>never</strong> uploaded to our servers, never shared with third parties, never sold, and never used for advertising, marketing, or data mining.</li>
+    </ul>
+
+    <h2>4. Motion Sensors, Local Network &amp; Watch Connectivity</h2>
+    <ul>
+      <li><strong>Apple Watch Motion (CoreMotion):</strong> Used solely in real time during physical reaction drills to detect explosive movement onset. Raw sensor streams are processed locally and discarded immediately.</li>
+      <li><strong>Local Network (MultipeerConnectivity):</strong> Used only when you start or join a Multi-Device Virtual Pods session to exchange encrypted drill timing signals with nearby Apple devices over peer-to-peer Wi-Fi/Bluetooth.</li>
+    </ul>
+
+    <h2>5. Apple Game Center &amp; StoreKit Purchases</h2>
+    <p>Optional global and friend leaderboards are powered by Apple Game Center, and subscriptions or one-time purchases are processed solely by Apple through StoreKit 2. We never receive or store your payment card details.</p>
+
+    <h2>6. Seed Challenge Links</h2>
+    <p>When you choose to share a Friend Challenge link (<code>https://kaviq.app/c?...</code>), the link encodes the drill type, randomized seed, your score, and your chosen display name directly in the URL so a friend can race the exact same sequence without requiring any backend database.</p>
+
+    <h2>7. Deleting Your Data</h2>
+    <p>You can permanently delete all local and private iCloud reflex history at any time inside the app via <strong>Insights &rarr; Privacy &amp; Data &rarr; Delete All Local &amp; iCloud Data</strong>. You may also revoke Apple Health permissions anytime in the iOS Health app.</p>
+
+    <h2>8. Children&rsquo;s Privacy</h2>
+    <p>KAVIQ does not knowingly collect personal information from children under 13 (or the applicable age in your jurisdiction) because no account registration or server-side personal data collection is required.</p>
+
+    <h2>9. Contact Us</h2>
+    <p>For privacy requests or questions, email <a href="mailto:support@kaviq.app">support@kaviq.app</a>.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div><strong style="color:var(--text);">KAVIQ</strong> by Rendezvous Labs</div>
+        <div>&copy; 2026 Rendezvous Labs (Operated by Harsh Arora). All rights reserved.</div>
+      </div>
+      <div class="footer-links">
+        <a href="../">Home</a>
+        <a href="../support/">Support &amp; FAQ</a>
+        <a href="../terms/">Terms of Use</a>
+        <a href="mailto:support@kaviq.app">support@kaviq.app</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../app.js"></script>
+</body>
+</html>

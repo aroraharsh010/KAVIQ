@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aroraharsh010.github.io/KAVIQ/sitemap.xml

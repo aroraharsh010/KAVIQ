@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page Not Found — KAVIQ</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at 50% 10%, #13253B 0%, #0B0E14 60%);
+      color: #F8FAFC;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      text-align: center;
+    }
+    .box {
+      max-width: 460px;
+      background: #131823;
+      border: 1px solid #22293A;
+      border-radius: 24px;
+      padding: 40px 28px;
+    }
+    .code { font-size: 56px; font-weight: 900; color: #22E58B; line-height: 1; margin-bottom: 10px; }
+    h1 { font-size: 22px; font-weight: 800; margin-bottom: 10px; }
+    p { font-size: 14.5px; color: #94A3B8; margin-bottom: 24px; line-height: 1.6; }
+    a {
+      display: inline-block;
+      padding: 13px 22px;
+      border-radius: 14px;
+      background: #22E58B;
+      color: #06150E;
+      font-weight: 800;
+      font-size: 15px;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <div class="code">404</div>
+    <h1>False Start — Page Not Found</h1>
+    <p>The KAVIQ page you're looking for doesn't exist or has moved. Head back to the starting line.</p>
+    <a id="home-link" href="https://aroraharsh010.github.io/KAVIQ/">Back to KAVIQ Home</a>
+  </div>
+  <script>
+    if (window.location.hostname !== "aroraharsh010.github.io") {
+      document.getElementById("home-link").setAttribute("href", "/");
+    }
+  </script>
+</body>
+</html>

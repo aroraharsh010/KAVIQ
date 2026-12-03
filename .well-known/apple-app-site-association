@@ -1,0 +1,18 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["62JC783HBP.com.kaviq.ios"],
+        "components": [
+          {
+            "/": "/c*",
+            "comment": "KAVIQ Deterministic Seed Challenge Universal Links"
+          }
+        ]
+      }
+    ]
+  },
+  "appclips": {
+    "apps": ["62JC783HBP.com.kaviq.ios.Clip"]
+  }
+}
