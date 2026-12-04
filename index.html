@@ -3,8 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>KAVIQ — Train Your Reflexes in Milliseconds | iPhone, iPad &amp; Apple Watch</title>
-  <meta name="description" content="Frame-accurate 120Hz multi-sport reaction training, 100Hz Apple Watch CoreMotion, peer-to-peer Virtual BlazePods, and private on-device CNS Readiness. Built by Rendezvous Labs.">
+  <title>KAVIQ — Reflex &amp; Reaction Time Training App for iPhone, iPad &amp; Apple Watch</title>
+  <meta name="description" content="KAVIQ is a native 120Hz reflex and reaction time training app for athletes across iPhone, iPad, and Apple Watch. 8 multi-sport drills, 100Hz Watch CoreMotion, Virtual BlazePods, and private on-device CNS Readiness.">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
   <meta name="theme-color" content="#0B0E14">
 
   <!-- Icons -->
@@ -27,6 +28,133 @@
   <meta name="twitter:image" content="https://kaviq.app/assets/og-card.png">
 
   <link rel="stylesheet" href="./styles.css">
+
+  <!-- Structured Data (Schema.org JSON-LD for Google Search, Rich Results & AI Mode) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://kaviq.app/#website",
+        "name": "KAVIQ",
+        "url": "https://kaviq.app/",
+        "description": "Precision 120Hz reflex and reaction time training app for iPhone, iPad, and Apple Watch."
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://kaviq.app/#organization",
+        "name": "Rendezvous Labs",
+        "url": "https://kaviq.app/",
+        "logo": "https://kaviq.app/assets/app-icon.png",
+        "email": "support@kaviq.app",
+        "sameAs": [
+          "https://github.com/aroraharsh010/KAVIQ"
+        ]
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://kaviq.app/#app",
+        "name": "KAVIQ: Reflex Training",
+        "alternateName": ["KAVIQ", "KAVIQ Reflex App"],
+        "applicationCategory": "HealthApplication",
+        "applicationSubCategory": "Sports & Athletic Reaction Time Training",
+        "operatingSystem": "iOS 17.0+, iPadOS 17.0+, watchOS 10.0+",
+        "url": "https://kaviq.app/",
+        "image": "https://kaviq.app/assets/og-card.png",
+        "screenshot": [
+          "https://kaviq.app/assets/previews/web-hero-iphone.png",
+          "https://kaviq.app/assets/previews/web-drills-arena.png",
+          "https://kaviq.app/assets/previews/web-duo-fold.png",
+          "https://kaviq.app/assets/previews/web-ipad-wall.png",
+          "https://kaviq.app/assets/previews/web-watch-motion.png",
+          "https://kaviq.app/assets/previews/web-virtual-pods.png"
+        ],
+        "description": "Native Swift 6 reflex and reaction time training app for athletes with 120Hz ProMotion frame-sync, 8 multi-sport neuro-athletic drills, 100Hz Apple Watch CoreMotion physical reaction sensing, peer-to-peer Virtual BlazePods across 2-6 Apple devices, and 100% on-device Apple Health CNS Readiness insights.",
+        "featureList": [
+          "120Hz ProMotion CADisplayLink frame-sync and UIKit hardware touch timestamps",
+          "8 multi-sport drills: Reflex Wall, Start Lights, Feint Filter, Split Decision, Starter Gun, Haptic Pulse, Target Intercept, Focus Overload",
+          "100Hz Apple Watch CoreMotion physical punch, swing, and sprint onset sensing with NTP clock sync",
+          "Peer-to-peer Virtual BlazePods linking 2 to 6 nearby iPhones and iPads via MultipeerConnectivity",
+          "iPad Pro and iPhone Duo Fold crease-safe 4x3 two-handed Reflex Wall and 1v1 Flat-Table Face-Off duels",
+          "100% on-device Apple Health Sleep and HRV CNS Readiness correlations",
+          "Private iCloud sync, Game Center leaderboards, deterministic Ghost Seed Challenges, zero ads, and zero sign-up"
+        ],
+        "publisher": {
+          "@id": "https://kaviq.app/#organization"
+        },
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "KAVIQ Free Forever",
+            "price": "0",
+            "priceCurrency": "USD",
+            "description": "Unlimited Reflex Wall, Start Lights, Feint Filter, Daily 60s Warm-Up, Streaks, Game Center leaderboards, and iCloud sync."
+          },
+          {
+            "@type": "Offer",
+            "name": "KAVIQ Pro Monthly",
+            "price": "4.99",
+            "priceCurrency": "USD",
+            "description": "Monthly subscription unlocking all 8 drills, Apple Watch 100Hz CoreMotion, Virtual BlazePods, iPad 4x3 Wall, and CNS Readiness lab."
+          },
+          {
+            "@type": "Offer",
+            "name": "KAVIQ Pro Annual",
+            "price": "29.99",
+            "priceCurrency": "USD",
+            "description": "Annual subscription with 7-day free trial unlocking all KAVIQ Pro features across iPhone, iPad, and Apple Watch."
+          },
+          {
+            "@type": "Offer",
+            "name": "KAVIQ Founder Lifetime",
+            "price": "79.99",
+            "priceCurrency": "USD",
+            "description": "One-time purchase unlocking KAVIQ Pro permanently across all Apple devices on one Apple ID."
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://kaviq.app/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How is KAVIQ more accurate than web-based reaction tests?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Web tests are constrained by browser frame queues and JavaScript event jitter. KAVIQ is built natively in Swift 6 using CADisplayLink to sync stimulus onset to your display's exact 120Hz ProMotion refresh frame and reads hardware UITouch.timestamp directly from UIKit."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need an Apple Watch or iPad to use KAVIQ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. iPhone is the primary flagship experience with all 8 drills, CNS Readiness, Virtual Pods, and widgets. If you also own an Apple Watch or iPad, KAVIQ automatically unlocks 100Hz physical motion detection and the wide 4x3 two-handed wall under the same Apple ID."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do Virtual BlazePods work without extra hardware or Wi-Fi?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "KAVIQ uses Apple's encrypted peer-to-peer MultipeerConnectivity (AWDL) over direct Wi-Fi and Bluetooth between 2 to 6 nearby iPhones or iPads. Each pod measures your tap locally on its own clock so wireless latency never corrupts your reaction time."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is my Apple Health sleep or HRV data ever uploaded to a server?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Never. All Apple Health correlations are computed 100% on-device. KAVIQ runs zero tracking servers and zero third-party ad SDKs."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <!-- Sticky Navigation -->
@@ -42,6 +170,7 @@
         <a href="#drills">8 Drills</a>
         <a href="#ecosystem">Ecosystem</a>
         <a href="#pricing">Pricing</a>
+        <a href="./reaction-time-guide/">Reflex Guide</a>
         <a href="./support/">Support</a>
       </nav>
 
@@ -572,6 +701,7 @@
         <div>&copy; 2026 Rendezvous Labs (Operated by Harsh Arora). All rights reserved.</div>
       </div>
       <div class="footer-links">
+        <a href="./reaction-time-guide/">Reflex Guide</a>
         <a href="./support/">Support &amp; FAQ</a>
         <a href="./privacy/">Privacy Policy</a>
         <a href="./terms/">Terms of Use</a>

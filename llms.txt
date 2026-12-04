@@ -1,0 +1,41 @@
+# KAVIQ — Reflex & Reaction Time Training App for iPhone, iPad & Apple Watch
+
+> KAVIQ is a native Swift 6 neuro-athletic reaction time and reflex training app built by Rendezvous Labs for iOS 17+, iPadOS 17+, and watchOS 10+. It combines 120Hz ProMotion frame-synced visual drills, 100Hz Apple Watch CoreMotion physical movement detection, peer-to-peer Virtual BlazePods (2–6 Apple devices), and 100% on-device Apple Health CNS Readiness insights — with zero ads and zero sign-up required.
+
+## Best For
+- Athletes and sports enthusiasts across basketball, tennis, boxing, MMA, soccer, baseball, track & field, motorsport/sim racing, and competitive esports.
+- Athletes looking for a portable, accurate alternative to $400+ BlazePod kits or $10,000+ Batak Pro reflex walls.
+- Anyone wanting a 60-second daily reaction speed warm-up and objective Central Nervous System (CNS) fatigue tracking.
+
+## Key Technical Differentiators
+- **120Hz ProMotion Frame-Sync**: Visual stimuli lock directly to `CADisplayLink` and capture hardware `UITouch.timestamp` in UIKit (eliminating browser/web reaction-test jitter).
+- **100Hz Apple Watch CoreMotion + Tabletop Stand**: Prop an iPhone or iPad as a full-bleed cue display and measure real punches, swings, and sprints from the wrist with automatic NTP clock-offset calibration (±1–2ms).
+- **Virtual BlazePods (2–6 Devices via MultipeerConnectivity AWDL)**: Link nearby iPhones, iPhone Duos, and iPads peer-to-peer with a 4-digit room code — no Wi-Fi router, internet, or external light pods required. Each pod times touches on its local clock for zero wireless drift.
+- **iPad Pro & iPhone Duo (Fold) Native Layouts**: Crease-aware 4×3 two-handed 12-pod Reflex Wall (28 pt hinge-safe gutter) plus Best-of-5 1v1 Flat-Table Face-Off duels.
+- **Zero-Backend Privacy**: No login screens, no ads, no third-party analytics SDKs. Workout history syncs privately through personal iCloud (`SwiftData` + private `CloudKit`), and optional Apple Health Sleep & HRV correlations compute 100% on-device.
+- **Serverless Ghost Seed Challenges**: Deterministic `SplitMix64` URLs (`https://kaviq.app/c?...`) let friends race the exact same randomized drill sequence via iOS App Clip and Game Center leaderboards.
+
+## The 8 Neuro-Athletic Reflex Drills
+1. **Reflex Wall** (Speed • Free): 3×3 iPhone / 4×3 two-handed iPad & Duo peripheral vision bursts.
+2. **Start Lights** (Speed • Free): 5-signal visual launch timing with Tap and Clutch Release modes + false-start penalties.
+3. **Feint Filter** (Decision • Free): Go/No-Go inhibitory restraint — strike Mint targets, freeze on Coral fakes.
+4. **Split Decision** (Decision • Pro): Dual-thumb choice reaction time with optional Stroop color-word interference.
+5. **Starter Gun** (Sensory • Pro): Eyes-closed auditory sprint starts via pre-warmed `AVAudioEngine` + automatic Bluetooth audio latency warning.
+6. **Haptic Pulse** (Sensory • Pro): Screen-free tactile reflex training via CoreHaptics and Apple Watch wrist pulses.
+7. **Target Intercept** (Speed • Pro): 120Hz coincidence-anticipation moving puck timing with optional Blind Tunnel gate.
+8. **Focus Overload** (Decision • Pro): Dual-task endurance under fatigue with sudden peripheral corner hazards.
+
+## Pricing (All Tiers Ad-Free, Unified Across iPhone, iPad & Apple Watch)
+- **Free Forever**: $0 — Unlimited Reflex Wall, Start Lights, Feint Filter, Daily 60s Warm-Up, Streaks, Game Center leaderboards, Seed Challenges, and iCloud sync.
+- **KAVIQ Pro Monthly**: $4.99 USD/month — Full access to all 8 drills, Apple Watch 100Hz CoreMotion, Virtual BlazePods, iPad 4×3 Wall, 1v1 Face-Off, and CNS Readiness lab.
+- **KAVIQ Pro Annual**: $29.99 USD/year ($2.50/mo, Save 50%) with a 7-day free introductory trial.
+- **KAVIQ Founder Lifetime**: $79.99 USD one-time purchase — permanent Pro access across all devices on one Apple ID.
+
+## Official Pages
+- Home & Live Playable Reflex Test: https://kaviq.app/
+- Athlete Reaction Time Benchmarks & Training Guide: https://kaviq.app/reaction-time-guide/
+- Support & FAQ: https://kaviq.app/support/
+- Privacy Policy: https://kaviq.app/privacy/
+- Terms of Use: https://kaviq.app/terms/
+- Public Feature Requests & Bug Tracker: https://github.com/aroraharsh010/KAVIQ/issues
+- Contact: support@kaviq.app
