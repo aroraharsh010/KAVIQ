@@ -1149,7 +1149,7 @@ a {
   margin-bottom: 16px;
 }
 
-.prose a {
+.prose a:not(.btn) {
   color: var(--mint);
   font-weight: 600;
 }
