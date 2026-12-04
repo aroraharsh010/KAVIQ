@@ -2,10 +2,11 @@
 
 Official marketing website, legal/support pages, deterministic Seed Challenge fallback page, and App Store Connect launch assets for **KAVIQ** (*Train Your Reflexes in Milliseconds*) by **Rendezvous Labs**.
 
-- **Live Website (GitHub Pages)**: [https://aroraharsh010.github.io/KAVIQ/](https://aroraharsh010.github.io/KAVIQ/)
-- **Support & FAQ**: [https://aroraharsh010.github.io/KAVIQ/support/](https://aroraharsh010.github.io/KAVIQ/support/)
-- **Privacy Policy**: [https://aroraharsh010.github.io/KAVIQ/privacy/](https://aroraharsh010.github.io/KAVIQ/privacy/)
-- **Terms of Use**: [https://aroraharsh010.github.io/KAVIQ/terms/](https://aroraharsh010.github.io/KAVIQ/terms/)
+- **Live Website**: [https://kaviq.app/](https://kaviq.app/)
+- **Support & FAQ**: [https://kaviq.app/support/](https://kaviq.app/support/)
+- **Privacy Policy**: [https://kaviq.app/privacy/](https://kaviq.app/privacy/)
+- **Terms of Use**: [https://kaviq.app/terms/](https://kaviq.app/terms/)
+- **Bug Reports & Feature Requests**: [GitHub Issues](https://github.com/aroraharsh010/KAVIQ/issues)
 
 ---
 
@@ -39,15 +40,7 @@ KAVIQ/
 
 ---
 
-## Enabling GitHub Pages (1-Time Setup)
+## Deployment (Cloudflare Pages & GitHub Pages)
 
-1. Go to **Repository Settings → Pages** on GitHub (`https://github.com/aroraharsh010/KAVIQ/settings/pages`).
-2. Under **Build and deployment → Source**, select **Deploy from a branch** → Branch **`main`** → Folder **`/(root)`** → click **Save**.
-3. Wait ~60 seconds for GitHub Pages to publish to `https://aroraharsh010.github.io/KAVIQ/`.
-
-## Migrating to Custom Domain (`kaviq.app`) Later
-
-All internal links use relative paths, so migrating to `kaviq.app` takes 3 quick steps:
-1. Add a `CNAME` file containing `kaviq.app` (or deploy to Cloudflare Pages so `_headers` serves `/.well-known/apple-app-site-association` with `Content-Type: application/json`).
-2. Update `og:url`, `og:image`, `robots.txt`, and `sitemap.xml` from `https://aroraharsh010.github.io/KAVIQ/` to `https://kaviq.app/`.
-3. Update the Support, Marketing, and Privacy Policy URLs in App Store Connect to `https://kaviq.app/...`.
+- **Primary Production (`https://kaviq.app/`)**: Deployed via **Cloudflare Pages** connected to `main` (root `/`), which honors `_headers` so `/.well-known/apple-app-site-association` serves with `Content-Type: application/json` for Apple Universal Links and App Clips.
+- **GitHub Pages Mirror**: Also compatible with **Settings → Pages → Deploy from a branch (`main` / `/(root)`)**.

@@ -44,10 +44,12 @@
     <div class="code">404</div>
     <h1>False Start — Page Not Found</h1>
     <p>The KAVIQ page you're looking for doesn't exist or has moved. Head back to the starting line.</p>
-    <a id="home-link" href="https://aroraharsh010.github.io/KAVIQ/">Back to KAVIQ Home</a>
+    <a id="home-link" href="https://kaviq.app/">Back to KAVIQ Home</a>
   </div>
   <script>
-    if (window.location.hostname !== "aroraharsh010.github.io") {
+    if (window.location.hostname === "aroraharsh010.github.io") {
+      document.getElementById("home-link").setAttribute("href", "https://aroraharsh010.github.io/KAVIQ/");
+    } else {
       document.getElementById("home-link").setAttribute("href", "/");
     }
   </script>

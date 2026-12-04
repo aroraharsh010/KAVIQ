@@ -17,9 +17,9 @@ Copy-paste-ready metadata, App Review notes, screenshot upload guide, and social
 | **Age Rating** | — | `4+` | — |
 | **Price** | — | `Free` *(In-App Purchases for KAVIQ Pro)* | — |
 | **Copyright** | — | `© 2026 Rendezvous Labs` | — |
-| **Support URL** | — | `https://aroraharsh010.github.io/KAVIQ/support/` *(later: `https://kaviq.app/support`)* | — |
-| **Marketing URL** | — | `https://aroraharsh010.github.io/KAVIQ/` *(later: `https://kaviq.app`)* | — |
-| **Privacy Policy URL** | — | `https://aroraharsh010.github.io/KAVIQ/privacy/` *(later: `https://kaviq.app/privacy`)* | — |
+| **Support URL** | — | `https://kaviq.app/support` | — |
+| **Marketing URL** | — | `https://kaviq.app` | — |
+| **Privacy Policy URL** | — | `https://kaviq.app/privacy` | — |
 
 ### Keywords (98 / 100 characters — no spaces after commas)
 ```text
@@ -72,8 +72,8 @@ SUBSCRIPTIONS & PRICING
 Start free with unlimited Reflex Wall, Start Lights, Feint Filter, Daily Warm-Up, and Game Center leaderboards. Upgrade to KAVIQ Pro ($4.99/mo, $29.99/yr with 7-day free trial, or $79.99 Founder Lifetime) to unlock all 8 drills, Apple Watch motion, iPad 4×3 Wall, Virtual Pods, and CNS Readiness across all your Apple devices.
 
 Subscriptions auto-renew unless canceled at least 24 hours before the end of the current period in Apple Account Settings.
-Privacy Policy: https://aroraharsh010.github.io/KAVIQ/privacy/
-Terms of Use: https://aroraharsh010.github.io/KAVIQ/terms/
+Privacy Policy: https://kaviq.app/privacy
+Terms of Use: https://kaviq.app/terms
 ```
 
 ---
@@ -207,7 +207,7 @@ Thanks for testing the KAVIQ beta! Please try:
 > 4/ KAVIQ is in TestFlight beta right now!
 >
 > Try the live browser mini-demo (Start Lights + 3×3 Reflex Wall) and request beta access here:
-> https://aroraharsh010.github.io/KAVIQ/
+> https://kaviq.app
 
 ---
 
@@ -223,4 +223,4 @@ Thanks for testing the KAVIQ beta! Please try:
 > - **On-device CNS Readiness** correlating reaction latency with Apple Health Sleep & HRV without health data ever leaving the phone
 >
 > You can try a live interactive preview of Start Lights & Reflex Wall right on the website and join the TestFlight beta:
-> https://aroraharsh010.github.io/KAVIQ/
+> https://kaviq.app
